@@ -1,0 +1,42 @@
+{
+  "run_id": "956cade3dcebcbf3da814c419f7ed44d83543507eebdd9254cdf26b7431e408b",
+  "created_utc": "2026-11-30T13:13:09.734819+00:00",
+  "protocol": "controlled_v1",
+  "questions_hash": "6328621d2458612a413cb15c480bf7aee1718ad86adb47d87daee5bb492b40e2",
+  "question_count": 80,
+  "llm": "qwen2.5:3b",
+  "embedding": "BAAI/bge-m3",
+  "embedding_device": "cuda",
+  "ollama_num_gpu": 0,
+  "temperature": 0.1,
+  "num_ctx": 8192,
+  "num_predict": 700,
+  "faiss_vectors": 51470,
+  "faiss_dim": 1024,
+  "index_files_sha256": {
+    "faiss.index": "c34ce5d1ae9eca461867b9410c37e3ac375a248874704afc13ed4939a47fcad5",
+    "docstore.json": "a16909159aa29a354e14ca9a761bfee9e4775ea698b580aa4974b9c3c1b10477",
+    "index_store.json": "631dd0294d89ea3c69094cb3794dedf995d5d88dc6e4edfe3cadc176185fd8b5"
+  },
+  "graph_counts": {
+    "chunks": 2201,
+    "entities": 9455,
+    "relations": 7440
+  },
+  "graph_engine_sha256": "ab0ed2c445c01189ccae4466009112eff7cadf9524d5bf253604cad5f754b016",
+  "runner_sha256": "e148eccda3fa261f888f041d60d99f29e184c73e9886b8afbf7b8fbf39a7c142",
+  "max_chunks": 8,
+  "graph_seed_chunks": 4,
+  "max_graph_chunks": 4,
+  "max_chunk_chars": 1000,
+  "max_context_chars": 11000,
+  "relation_chars": 1800,
+  "max_entities": 20,
+  "max_relations": 25,
+  "answer_prompt": "You are a question-answering assistant for an enterprise knowledge repository.\nAnswer using ONLY the provided evidence. Source document passages are primary evidence; any knowledge graph relations are supplementary and may be noisy. Do not invent facts. If evidence is insufficient, state that clearly. Cite supporting chunk IDs using [chunk_id]. Ans...(truncated)",
+  "hyde_prompt": "You are an expert in enterprise documents, AI governance, policies, and compliance.\nWrite a concise hypothetical passage (100-180 words) that would likely answer the following question.\nQuestion: {question}\nWrite only the hypothetical passage. Do not add explanations or introductions.",
+  "method_order": "rotate each question",
+  "timing": "warm-up excluded; per-request elapsed wall time",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.0"
+}

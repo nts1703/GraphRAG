@@ -1,0 +1,16 @@
+﻿metric,method,mean,n_common_questions
+faithfulness,naive,0.5029230941202772,71
+faithfulness,hyde,0.5565727699530516,71
+faithfulness,graphrag,0.611737089201878,71
+answer_relevancy,naive,0.6155677515925031,80
+answer_relevancy,hyde,0.6758587237181458,80
+answer_relevancy,graphrag,0.6060961982577515,80
+context_precision,naive,0.6726668083682598,80
+context_precision,hyde,0.6533423327442399,80
+context_precision,graphrag,0.6502868657631775,80
+context_recall,naive,0.7829710144927536,46
+context_recall,hyde,0.7554347826086957,46
+context_recall,graphrag,0.8804347826086957,46
+factual_correctness,naive,0.24772151898734177,79
+factual_correctness,hyde,0.23240506329113925,79
+factual_correctness,graphrag,0.19075949367088607,79

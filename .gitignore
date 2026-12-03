@@ -1,0 +1,23 @@
+﻿venv/
+.venv/
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.zip
+kquantrong/
+.env
+
+# Bo sung thu muc & file du lieu lon
+.venv_ragas/
+data/
+cuad_download/
+chunks.jsonl
+extracted_triplets.jsonl
+kaggle_upload/
+_backups_web_dual_model/
+_rag_lab_web_backup_*/
+*.bak*
+*.faiss
+*.pkl
+*.index

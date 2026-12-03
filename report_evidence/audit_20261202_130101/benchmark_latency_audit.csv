@@ -1,0 +1,4 @@
+﻿method,n,mean_seconds,median_seconds,min_seconds,max_seconds
+naive,80,50.7895,31.6154,7.0249,358.4407
+hyde,80,79.1276,52.5564,31.0691,475.9142
+graphrag,80,48.7819,39.3805,22.7103,250.2945

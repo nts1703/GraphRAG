@@ -1,0 +1,16 @@
+﻿metric,method,valid_scores,missing_scores,matched_questions,mean_all_valid,mean_matched
+faithfulness,naive,79,1,71,0.5089562,0.50292309
+faithfulness,hyde,79,1,71,0.53312236,0.55657277
+faithfulness,graphrag,73,7,71,0.60696347,0.61173709
+answer_relevancy,naive,80,0,80,0.61556775,0.61556775
+answer_relevancy,hyde,80,0,80,0.67585872,0.67585872
+answer_relevancy,graphrag,80,0,80,0.6060962,0.6060962
+context_precision,naive,80,0,80,0.67266681,0.67266681
+context_precision,hyde,80,0,80,0.65334233,0.65334233
+context_precision,graphrag,80,0,80,0.65028687,0.65028687
+context_recall,naive,71,9,46,0.79366197,0.78297101
+context_recall,hyde,71,9,46,0.7306841,0.75543478
+context_recall,graphrag,59,21,46,0.88983051,0.88043478
+factual_correctness,naive,79,1,79,0.24772152,0.24772152
+factual_correctness,hyde,80,0,79,0.23575,0.23240506
+factual_correctness,graphrag,80,0,79,0.199125,0.19075949

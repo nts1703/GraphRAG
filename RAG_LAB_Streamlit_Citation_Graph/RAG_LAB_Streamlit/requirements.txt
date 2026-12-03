@@ -1,0 +1,6 @@
+streamlit>=1.44,<2
+requests>=2.31,<3
+plotly>=5.20,<7
+networkx>=3.2,<4
+neo4j>=5.15,<7
+python-dotenv>=1.0,<2

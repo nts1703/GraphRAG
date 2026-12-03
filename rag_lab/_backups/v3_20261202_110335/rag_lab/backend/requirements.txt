@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.30,<1
+python-dotenv>=1,<2
+# The existing GraphRAG 'venv' must already have the project versions of:
+# faiss-cpu/faiss-gpu, torch, numpy, llama-index, llama-index-embeddings-huggingface,
+# llama-index-llms-ollama, neo4j.

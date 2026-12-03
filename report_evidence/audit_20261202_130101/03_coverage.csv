@@ -1,0 +1,16 @@
+﻿metric,method,valid,missing,coverage_pct
+faithfulness,naive,79,1,98.75
+faithfulness,hyde,79,1,98.75
+faithfulness,graphrag,73,7,91.25
+answer_relevancy,naive,80,0,100.0
+answer_relevancy,hyde,80,0,100.0
+answer_relevancy,graphrag,80,0,100.0
+context_precision,naive,80,0,100.0
+context_precision,hyde,80,0,100.0
+context_precision,graphrag,80,0,100.0
+context_recall,naive,71,9,88.75
+context_recall,hyde,71,9,88.75
+context_recall,graphrag,59,21,73.75
+factual_correctness,naive,79,1,98.75
+factual_correctness,hyde,80,0,100.0
+factual_correctness,graphrag,80,0,100.0

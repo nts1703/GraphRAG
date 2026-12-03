@@ -1,0 +1,44 @@
+# ====================== Core ======================
+llama-index>=0.12.0
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+llama-index-vector-stores-faiss
+llama-index-readers-file
+
+# ====================== Embedding & Retrieval ======================
+sentence-transformers
+FlagEmbedding
+faiss-cpu
+tiktoken
+numpy
+pandas
+pyarrow
+
+# ====================== LLM Local ======================
+ollama
+
+# ====================== GraphRAG + Neo4j ======================
+graphrag
+neo4j
+networkx
+
+# ====================== Evaluation ======================
+ragas
+datasets
+
+# ====================== Demo ======================
+streamlit
+streamlit-agraph          # để vẽ knowledge graph
+plotly
+
+# ====================== PDF / Document processing ======================
+pymupdf
+python-docx
+tqdm
+regex
+
+# ====================== Utils ======================
+python-dotenv
+pyyaml
+rich
+loguru

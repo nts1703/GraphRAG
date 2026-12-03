@@ -1,0 +1,51 @@
+﻿{
+    "root":  "D:\\Ki1_Nam4\\Hoc_Sau\\GraphRAG",
+    "backup":  "D:\\Ki1_Nam4\\Hoc_Sau\\GraphRAG\\_backups_web_dual_model\\20261203_210606",
+    "installed":  "2026-12-03T21:06:07",
+    "files":  [
+                  {
+                      "path":  "rag_lab\\backend\\benchmark_core.py",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "rag_lab\\backend\\main.py",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "rag_lab\\backend\\model_selection.py",
+                      "existed":  false
+                  },
+                  {
+                      "path":  "rag_lab\\backend\\pipeline.py",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "rag_lab\\backend\\streaming.py",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "rag_lab\\frontend\\app\\globals.css",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "rag_lab\\frontend\\app\\layout.tsx",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "rag_lab\\frontend\\app\\page.tsx",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "START_Web.cmd",
+                      "existed":  true
+                  },
+                  {
+                      "path":  "RUN_RAG_BACKEND.cmd",
+                      "existed":  false
+                  },
+                  {
+                      "path":  "RUN_RAG_FRONTEND.cmd",
+                      "existed":  false
+                  }
+              ]
+}
